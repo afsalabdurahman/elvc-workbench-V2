@@ -1,0 +1,4 @@
+elevenlabs
+google-genai
+python-dotenv
+streamlit

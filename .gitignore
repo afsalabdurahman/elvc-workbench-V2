@@ -1,0 +1,38 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Voice recordings, audio & video outputs (privacy protection)
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.webm
+*.aac
+*.flac
+*.opus
+*.mp4
+*.mov
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+
+# Android build & local config
+android-app/local.properties
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/.idea/
+*.keystore
+*.jks
+*.apk
+*.aab
